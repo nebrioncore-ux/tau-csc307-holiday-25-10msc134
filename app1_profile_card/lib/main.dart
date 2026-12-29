@@ -255,7 +255,7 @@ class StudentProfileScreen extends StatelessWidget {
                         const _ContactTile(
                           icon: Icons.code,
                           title: 'GitHub Profile',
-                          value: 'Add your GitHub username',
+                          value: 'nebrioncore-ux',
                         ),
                       ],
                     ),
